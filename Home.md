@@ -29,3 +29,10 @@ Image
 ## Представление БД
 
 ![DataBase](images/DataBase.png)
+
+## Распределение ролей
+Игорь Backend developer, TeamLead
+Даниил Backend developer
+Вадим Designer, Frontend developer
+Роман Frontend developer, testing
+Ярослав documentation, testing
