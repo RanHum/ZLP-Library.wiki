@@ -31,8 +31,8 @@ Image
 ![DataBase](images/DataBase.png)
 
 ## Распределение ролей
-Игорь Backend developer, TeamLead
-Даниил Backend developer
-Вадим Designer, Frontend developer
-Роман Frontend developer, testing
-Ярослав documentation, testing
+* Игорь Backend developer, TeamLead
+* Даниил Backend developer
+* Вадим Designer, Frontend developer, testing
+* Роман Frontend developer, testing
+* Ярослав documentation, testing
