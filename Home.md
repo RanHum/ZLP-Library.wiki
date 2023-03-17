@@ -28,7 +28,7 @@
 
 ## UseCase диаграмма
 
-![UseCase](images/UseCase.png)
+![UseCase](images/UseCase_v1.1.png)
 
 ## Представление БД
 
