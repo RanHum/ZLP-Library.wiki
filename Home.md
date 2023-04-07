@@ -55,3 +55,6 @@
 * ```develop``` в ```feat.``` : Team Lead, разработчики
 * ```feat.``` в ```develop``` : Team Lead, разработчики
 * commits cherry-picking в ```beta```: разработчики
+
+## Диаграмма классов
+![classesdiagram](images/classesdiagram.png)
