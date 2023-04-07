@@ -57,4 +57,4 @@
 * commits cherry-picking в ```beta```: разработчики
 
 ## Диаграмма классов
-![classesdiagram](images/classesdiagram.png)
+![classesdiagram](images/ClassesDiagram.png)
