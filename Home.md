@@ -57,4 +57,7 @@
 * commits cherry-picking в ```beta```: разработчики
 
 ## Диаграмма классов
-![classesdiagram](images/ClassesDiagram.png)
+![classesdiagram](images/ClassesDiagram_v1.1.png)
+
+## [Спецификация требований](https://docs.google.com/spreadsheets/d/1Qeft1G2C6rWu1mOR5HnEHBW3O5N6Qr9uozgAaF519ZM/edit?usp=sharing)
+## [Стратегия тестирования](https://docs.google.com/spreadsheets/d/10MNy2V-4hU7B770T6U_Dg_Iqfy8NZ0QV/edit?usp=sharing&ouid=105828067749304667866&rtpof=true&sd=true)
